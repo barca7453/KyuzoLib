@@ -1,0 +1,6 @@
+# Ignore generated build trees
+build/
+Kyuzo/build/
+
+# Ignore all vendored sources (Catch2, ContextMemory, sqlite, etc.)
+Kyuzo/vendor/
